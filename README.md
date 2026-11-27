@@ -1,5 +1,7 @@
 # Y-Knot Fraud Detective
 
+**🔗 Live app:** https://y-knot.streamlit.app/
+
 End-to-end credit card fraud detection built with XGBoost and a Streamlit dashboard. It handles severe class imbalance (about 0.17% of transactions are fraud) and supports batch predictions with downloadable results.
 
 ## Features
